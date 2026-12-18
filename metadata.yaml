@@ -1,0 +1,5 @@
+name: astrbot_plugin_attention_director
+display_name: 智能插件注意力调配
+desc: 为 DeepSeek 等模型注入动态推理策略，按工具权重和当前问题调整插件关注顺序，并在工具返回后提供注意力检查点。
+version: 0.1.0
+author: AstrBot Community
